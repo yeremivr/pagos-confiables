@@ -1,6 +1,6 @@
 # El pago que nunca existió
 
-**Trusted** · **Payments** · [Access](https://github.com/yeremivr/trusted-access) · [Encryption](https://github.com/yeremivr/trusted-encryption)
+**Confianza digital** · **Pagos** · [Accesos](https://github.com/yeremivr/accesos-confiables) · [Cifrado](https://github.com/yeremivr/cifrado-confiable)
 
 Un cliente muestra su celular, el comercio recibe la alerta de «pago confirmado» y entrega el producto. Todo parece normal, salvo por un detalle: nadie pagó.
 
@@ -55,7 +55,7 @@ Es un diseño, no un sistema en funcionamiento. Ningún control se ha probado to
 
 Todo este diseño descansa en una idea: nadie más puede hacerse pasar por el Motor de Pagos. ¿Y si quien lo intenta ya está dentro de la red?
 
-Llevamos esa pregunta a otro escenario, un banco completo, en **[Trusted Access](https://github.com/yeremivr/trusted-access)**. Revisamos su diseño varias veces y parecía correcto. No lo era.
+Llevamos esa pregunta a otro escenario, un banco completo, en **[Accesos confiables](https://github.com/yeremivr/accesos-confiables)**. Revisamos su diseño varias veces y parecía correcto. No lo era.
 
 ## El trabajo completo
 
