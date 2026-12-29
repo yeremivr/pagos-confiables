@@ -1,12 +1,12 @@
 # El pago que nunca existió
 
+**Trusted** · **Payments** · [Access](https://github.com/yeremivr/trusted-access) · [Encryption](https://github.com/yeremivr/trusted-encryption)
+
 Un cliente muestra su celular, el comercio recibe la alerta de «pago confirmado» y entrega el producto. Todo parece normal, salvo por un detalle: nadie pagó.
 
 Para lograrlo no haría falta tocar el saldo de nadie. Bastaría con que alguien dentro del sistema pudiera **publicar un aviso falso**.
 
 Este caso de estudio diseña la seguridad de PagoFácil, una billetera digital ficticia, y sigue el recorrido de un pago QR para responder una pregunta: **¿quién tiene permiso de decir que un pago ocurrió?**
-
-> **Trusted** es una serie sobre confianza digital. **Payments** pregunta quién puede confirmar un pago; [Access](https://github.com/yeremivr/trusted-access), quién puede entrar; [Encryption](https://github.com/yeremivr/trusted-encryption), cuánto tiempo seguirá siendo secreto lo que ciframos.
 
 ## La arquitectura
 
@@ -50,6 +50,12 @@ OWASP API Security Top 10 (2023), NIST SP 800-207 sobre Zero Trust, NIST SP 800-
 ## Límites
 
 Es un diseño, no un sistema en funcionamiento. Ningún control se ha probado todavía, y los diagramas señalan cuáles siguen como propuesta. Esperamos que la intervención baje el riesgo de 6 a 3, pero eso solo será cierto cuando una prueba rechace un aviso falso.
+
+## Queda una pregunta abierta
+
+Todo este diseño descansa en una idea: nadie más puede hacerse pasar por el Motor de Pagos. ¿Y si quien lo intenta ya está dentro de la red?
+
+Llevamos esa pregunta a otro escenario, un banco completo, en **[Trusted Access](https://github.com/yeremivr/trusted-access)**. Revisamos su diseño varias veces y parecía correcto. No lo era.
 
 ## El trabajo completo
 
